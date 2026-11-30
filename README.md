@@ -43,3 +43,4 @@ Final-year B.Tech Computer Engineering student focused on **backend systems, API
 | [**Contact-ai**](https://github.com/Nitya1520/Contact-ai) | Local-first GenAI CRM & contact assistant | Django REST Framework, Gemini API, React 19 |
 | [**Vulnerable_HR_Management**](https://github.com/Nitya1520/Vulnerable_HR_Management) | Intentionally vulnerable app for benchmarking SAST/DAST/SCA tools | Node.js, JavaScript, AppSec / OWASP |
 | [**Time-Tracker**](https://github.com/Nitya1520/Time-Tracker) | Offline-first multi-tenant desktop & cloud sync platform | TypeScript, Next.js, Prisma, Electron |
+| [**MasterG**](https://github.com/Nitya1520/MasterG) | RESTful backend API with JWT auth, PostgreSQL & Flutter client | Python, Django REST Framework, JWT, PostgreSQL, Flutter |
